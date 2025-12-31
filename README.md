@@ -10,27 +10,71 @@ This repository contains the complete documentation for the **Hybrid Intelligenc
 
 The HIT Model is not a set of tools or an isolated methodology, but an **organizational model** that redefines the concept of teams in the AI era.
 
+**📑 [Complete Resource Index →](INDEX.md)** - Quick navigation to all resources
+
 ---
 
 ## 📁 Repository Structure
 
 ```
-Hybrid-Intelligence-Teams/
-├── ita/                          # Italian Documentation
-│   ├── ita-one-liner.md          # Official one-liner and taglines
-│   ├── ita-executive-summary.md  # Executive summary
-│   ├── ita-manifesto.md          # Manifesto
-│   ├── ita-idee-di-monetizzazione.md  # Monetization ideas and brainstorming
-│   └── ita-whitepaper.md         # Complete white paper (14 sections)
+hitmodel/
+├── eng/                                    # English Documentation & Resources
+│   ├── eng-one-liner.md                    # Official one-liner and taglines
+│   ├── eng-executive-summary.md            # Executive summary
+│   ├── eng-manifesto.md                    # Manifesto
+│   ├── eng-monetization-ideas.md           # Business models & monetization
+│   ├── eng-whitepaper.md                   # Complete white paper (14 sections)
+│   │
+│   ├── guides/                             # 🆕 Step-by-step implementation guides
+│   │   ├── how-to-select-domain-lead.md    # Recruiting Domain Leads
+│   │   └── first-hit-in-7-days.md          # 7-day launch plan
+│   │
+│   ├── templates/                          # 🆕 Ready-to-use templates
+│   │   ├── job-descriptions/
+│   │   │   └── domain-lead-jd.md           # Domain Lead job posting
+│   │   └── assessment-frameworks/
+│   │       └── hit-readiness-checklist.md  # Org readiness assessment
+│   │
+│   ├── playbooks/                          # 🆕 Industry-specific playbooks
+│   │   └── hit-for-legal-tech.md           # Complete Legal Tech guide
+│   │
+│   ├── tools/                              # 🆕 Interactive assessments
+│   │   └── hit-assessment-quiz.md          # 25-question readiness quiz
+│   │
+│   └── case-studies/                       # 🆕 Real implementation examples
+│       └── case-study-template.md          # Template for documenting HITs
 │
-├── eng/                          # English Documentation
-│   ├── eng-one-liner.md          # Official one-liner and taglines
-│   ├── eng-executive-summary.md  # Executive summary
-│   ├── eng-manifesto.md          # Manifesto
-│   ├── eng-monetization-ideas.md # Monetization ideas and business models
-│   └── eng-whitepaper.md         # Complete white paper (14 sections)
+├── ita/                                    # Italian Documentation & Resources
+│   ├── ita-one-liner.md                    # One-liner ufficiale
+│   ├── ita-executive-summary.md            # Executive summary
+│   ├── ita-manifesto.md                    # Manifesto
+│   ├── ita-idee-di-monetizzazione.md       # Modelli business
+│   ├── ita-whitepaper.md                   # White paper completo
+│   │
+│   ├── guides/                             # 🆕 Guide implementazione
+│   │   └── come-selezionare-domain-lead.md # Selezione Domain Lead
+│   │
+│   ├── templates/                          # 🆕 Template pronti all'uso
+│   │   ├── job-descriptions/
+│   │   │   └── domain-lead-jd.md           # Job description Domain Lead
+│   │   └── assessment-frameworks/
+│   │       └── hit-readiness-checklist.md  # Checklist preparazione
+│   │
+│   ├── playbooks/                          # 🆕 Playbook settoriali
+│   │   └── hit-per-legal-tech.md           # Guida completa Legal Tech
+│   │
+│   ├── tools/                              # 🆕 Tool valutativi
+│   │   └── quiz-valutazione-hit.md         # Quiz 25 domande
+│   │
+│   └── case-studies/                       # 🆕 Esempi implementazione
+│       └── template-case-study.md          # Template case study
 │
-└── README.md                     # This file
+├── visuals/                                # 🆕 Visual assets
+│   └── hit-model-one-pager.md              # Visual one-page summary
+│
+├── NEXT-STEPS.md                           # Strategic roadmap
+├── IMPLEMENTATION-RESOURCES.md             # Resource guide
+└── README.md                               # This file
 ```
 
 ---
@@ -112,25 +156,86 @@ The HIT Model can be monetized through:
 
 ## 🚀 Getting Started
 
-### For Organizations
-Identify a high-complexity area where a HIT pilot team can be tested. Compose a team of 3-5 people with hybrid skills, define a clear objective, and measure results.
+### Quick Start Paths
 
-### For Consultants
-Study the HIT Model as a proprietary framework to offer to clients. Build competencies, documentation, and use cases. Position yourself as an expert in AI-native teams.
+#### 🎯 **Path 1: Understand the Model** (30 minutes)
+1. Read: [Visual One-Pager](visuals/hit-model-one-pager.md) (5 min)
+2. Read: [Executive Summary](eng/eng-executive-summary.md) (15 min)
+3. Take: [HIT Assessment Quiz](eng/tools/hit-assessment-quiz.md) (10 min)
 
-### For Founders
-If you're building a new organization, design teams from the start as HITs. Don't add AI to existing structures: build AI-native structures.
+#### 🏃 **Path 2: Launch Your First HIT** (7 days)
+1. **Assess readiness**: Complete [HIT Readiness Checklist](eng/templates/assessment-frameworks/hit-readiness-checklist.md)
+2. **Follow the guide**: Use [First HIT in 7 Days](eng/guides/first-hit-in-7-days.md)
+3. **Recruit team**: Use [Domain Lead Selection Guide](eng/guides/how-to-select-domain-lead.md)
+4. **Apply playbook**: Choose industry playbook (e.g., [Legal Tech](eng/playbooks/hit-for-legal-tech.md))
+
+#### 📚 **Path 3: Deep Dive** (3-4 hours)
+1. **Foundation**: Read complete [White Paper](eng/eng-whitepaper.md)
+2. **Philosophy**: Read [Manifesto](eng/eng-manifesto.md)
+3. **Implementation**: Review [Implementation Resources](IMPLEMENTATION-RESOURCES.md)
+4. **Planning**: Study [Next Steps](NEXT-STEPS.md)
+
+#### 💼 **Path 4: Business Model** (for consultants/entrepreneurs)
+1. Read: [Monetization Ideas](eng/eng-monetization-ideas.md)
+2. Review: Business model section in [Next Steps](NEXT-STEPS.md)
+3. Adapt: [Case Study Template](eng/case-studies/case-study-template.md) for your use cases
 
 ---
 
-## 📖 How to Use This Repository
+## 🎓 Resources by Role
 
-1. **Quick Introduction**: Start with [eng-one-liner.md](eng/eng-one-liner.md) or [eng-executive-summary.md](eng/eng-executive-summary.md)
-2. **Vision & Philosophy**: Read the [eng-manifesto.md](eng/eng-manifesto.md)
-3. **Complete Framework**: Study the full [eng-whitepaper.md](eng/eng-whitepaper.md)
-4. **Business Opportunities**: Explore [eng-monetization-ideas.md](eng/eng-monetization-ideas.md)
+### For CEOs & Founders
+- 📖 [Executive Summary](eng/eng-executive-summary.md) - Understand the strategic value
+- 📊 [HIT Assessment Quiz](eng/tools/hit-assessment-quiz.md) - Evaluate readiness
+- 🎯 [First HIT in 7 Days](eng/guides/first-hit-in-7-days.md) - Launch pilot
+- 💰 [Monetization Ideas](eng/eng-monetization-ideas.md) - Business applications
 
-*For Italian speakers, all documents are available in the [ita/](ita/) directory.*
+### For HR & Talent Leaders
+- 👥 [How to Select a Domain Lead](eng/guides/how-to-select-domain-lead.md)
+- 📋 [Domain Lead Job Description](eng/templates/job-descriptions/domain-lead-jd.md)
+- ✅ [HIT Readiness Checklist](eng/templates/assessment-frameworks/hit-readiness-checklist.md)
+
+### For Operations & Product Leaders
+- 🚀 [First HIT in 7 Days](eng/guides/first-hit-in-7-days.md)
+- 📘 Industry playbooks: [Legal Tech](eng/playbooks/hit-for-legal-tech.md)
+- 📊 [Case Study Template](eng/case-studies/case-study-template.md)
+
+### For Consultants & Advisors
+- 📚 Full repository (study all resources)
+- 💼 [Monetization strategies](eng/eng-monetization-ideas.md)
+- 🎯 [Next Steps](NEXT-STEPS.md) - Business development
+- 📋 All templates for client delivery
+
+---
+
+## 📖 Documentation Guide
+
+### Core Concepts
+- [Visual One-Pager](visuals/hit-model-one-pager.md) - Quick visual overview
+- [Executive Summary](eng/eng-executive-summary.md) - Comprehensive overview
+- [Manifesto](eng/eng-manifesto.md) - Vision and philosophy
+- [White Paper](eng/eng-whitepaper.md) - Complete framework (14 sections)
+
+### Implementation Guides
+- [First HIT in 7 Days](eng/guides/first-hit-in-7-days.md) - Day-by-day launch plan ⭐
+- [How to Select a Domain Lead](eng/guides/how-to-select-domain-lead.md) - Recruitment guide
+- [HIT Readiness Checklist](eng/templates/assessment-frameworks/hit-readiness-checklist.md) - Org assessment
+
+### Templates & Tools
+- [Domain Lead Job Description](eng/templates/job-descriptions/domain-lead-jd.md) - Ready to post
+- [HIT Assessment Quiz](eng/tools/hit-assessment-quiz.md) - 25 questions, scored
+- [Case Study Template](eng/case-studies/case-study-template.md) - Document your HIT
+
+### Industry Playbooks
+- [Legal Tech HIT](eng/playbooks/hit-for-legal-tech.md) - Complete implementation guide
+- More playbooks coming soon (Marketing, Product, Healthcare, Finance)
+
+### Strategic Planning
+- [Next Steps](NEXT-STEPS.md) - Strategic roadmap and quick wins
+- [Implementation Resources](IMPLEMENTATION-RESOURCES.md) - Full resource guide
+- [Monetization Ideas](eng/eng-monetization-ideas.md) - Business models
+
+*🇮🇹 Per chi parla italiano, tutte le risorse sono disponibili nella directory [ita/](ita/)*
 
 ---
 
